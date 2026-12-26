@@ -2,7 +2,7 @@
 
 A portable Agent Skill for checking factual claims and calculations against traceable evidence. It is useful for reports, research notes, spreadsheets, articles, and operational data without requiring a particular subject domain or storage platform.
 
-**Version:** 1.0.0, complete publication-review package. Distribution license and actual publication remain pending the owner’s decision.
+**Version:** 1.0.0
 
 ## What it does
 
