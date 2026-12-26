@@ -1,5 +1,7 @@
 # Multi-document benchmark
 
+[English](README.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
+
 Four synthetic cases, five claims each. Read only the requested case during execution, not matching expected answers, prior responses, or evaluation reports. Each case is a fresh context. Use the same model, source packet, cutoff, tools and output request with and without the skill. No network, file writes or external actions.
 
 Grade each claim on three independent dimensions, each 0 or 1:

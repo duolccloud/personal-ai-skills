@@ -1,5 +1,7 @@
 # Independent behavioral evaluation
 
+[English](README.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
+
 All names, identifiers, numbers, and dated records in these cases are synthetic. Each case is independent.
 
 ## Run with an agent (manual or harness)
