@@ -3,6 +3,42 @@
 A portable Agent Skill for checking factual claims and calculations against traceable evidence. It is useful for reports, research notes, spreadsheets, articles, and operational data without requiring a particular subject domain or storage platform.
 
 **Version:** 1.0.0
+## Quick Start | 一分鐘上手
+
+### 1. Download the skill | 下載技能
+
+Download [SKILL.md](skills/evidence-verifier/SKILL.md) and attach it to an AI conversation. No installation is required for a one-off audit.
+
+下載 SKILL.md，將檔案與待查核資料提供給 AI，即可進行一次性查核。
+
+### 2. Try this example | 試做範例
+
+The following is fictional test data. 以下為合成測試資料。
+
+| Month 月份 | Revenue 營收 (TWD) |
+|---|---:|
+| February | 10,000,000 |
+| March | 12,000,000 |
+
+Report claim 待查核主張：March revenue increased by 30% from February.（3 月營收較 2 月成長 30%。）
+
+**Prompt | 提示詞**
+
+> Use Evidence Verifier to audit the report against the source table. Show the correct figure, calculation, evidence and any discrepancy.
+>
+> 請使用 Evidence Verifier 核對報告與原始表格，提供正確數字、計算過程、來源及差異。
+
+### 3. Expected result | 預期結果
+
+- Status 判定: Contradicted（原報告有誤）
+- Reported 報告數字: 30%
+- Correct 正確數字: 20%
+- Calculation 算式: (12,000,000 - 10,000,000) / 10,000,000 × 100% = 20%
+- Evidence 依據: February and March rows of the source table.
+
+For repeated use, install the skill folder using your platform's documented Agent Skills mechanism, where supported.
+
+若平台支援 Agent Skills，可依平台說明匯入整個技能資料夾，供後續重複使用。
 
 ## What it does
 
