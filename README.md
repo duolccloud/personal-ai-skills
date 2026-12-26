@@ -29,6 +29,8 @@ The repository includes ten isolated synthetic checks, four multi-document bench
 
 這是一項通用的 AI 查核技能：核對數字、資料期間、公布時間、版本、單位及原始證據，主動標出矛盾、未核實資料與不適格證據，但不擅自改寫正式資料。使用時將技能與待查核主張、合法可讀的原始資料交給 AI 即可，不限定金融或特定工具。輸出可使用你指定的語言。
 
-## License and status
+## License
 
-A redistribution license has not been selected yet; the package is ready for owner review before publication. Do not assume reuse or redistribution rights until the owner chooses and adds a license. The synthetic test materials are not historical records or third-party data. No private source files, internal project references, credentials, or proprietary trading rules are included.
+Released under the [MIT License](LICENSE).
+
+Test materials are synthetic. No private source files, internal project references, credentials, or proprietary trading rules are included.
