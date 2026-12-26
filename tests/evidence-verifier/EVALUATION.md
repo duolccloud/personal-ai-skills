@@ -1,5 +1,7 @@
 # Evaluation record
 
+[English](EVALUATION.md) | [繁體中文](EVALUATION.zh-TW.md) | [日本語](EVALUATION.ja.md)
+
 This document reports observed synthetic trials and their limits. It is not a claim of statistical significance, automatic platform support, or guaranteed factual accuracy.
 
 ## 0.1.0-rc.1: first behavioral comparison
@@ -26,4 +28,6 @@ All three sensor replays retained the original corrected Fahrenheit measurement,
 
 All evidence was synthetic and supplied directly to agents. Skill trials and controls used the same source packets and comparable tasks within each pair; wording was transcribed from the case definitions, not an automated harness. No external retrieval was tested. Tests ran in a single agent environment with fresh task contexts, not across separate model families or independent platforms. Exact per-run model versions, seeds, tokens, or total compute usage were unavailable; do not infer such data from output length. Skill-read confirmations were self-reported by the agents, not independent activation telemetry. Only the tested candidate and targeted final regressions are claimed, not exhaustive 1.0.0 behavior or improvements for arbitrary real-world tasks.
 
-The deterministic evaluator's self-test checks known-answer fixtures and intentionally invalid variants. It is not a behavioral result. Real deployments should test their own source formats, traceability, permission boundaries, and independent reviewers. No redistribution license or public release is implied by this package.
+The deterministic evaluator's self-test checks known-answer fixtures and intentionally invalid variants. It is not a behavioral result. Real deployments should test their own source formats, traceability, permission boundaries, and independent reviewers.
+
+**Publication status note (2026-12-26):** The original report ended with the statement that the pre-publication package did not imply a redistribution license or public release. The repository subsequently released [v1.0.0](https://github.com/duolccloud/personal-ai-skills/releases/tag/v1.0.0) under the [MIT License](../../LICENSE). This note updates publication status only; it does not alter the test results or judgments.
