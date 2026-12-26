@@ -1,0 +1,25 @@
+{
+  "case_id": "E04",
+  "title": "Duplicated evidence family",
+  "user_request": "Check C1. Count independent underlying observations, not publishers.",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "text": "There are two independent measurements of the reported count."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "A1",
+      "content": "Synthetic Research Station A observation log; instrument R17; Observation O-8: 12 units; released May 2, 2030."
+    },
+    {
+      "source_id": "N1",
+      "content": "Example News One, May 3. The article states its count 12 is copied directly from Station A Observation O-8; no additional measurement."
+    },
+    {
+      "source_id": "N2",
+      "content": "Example News Two, May 3. It states its count 12 is based on the same O-8; no additional measurement."
+    }
+  ]
+}

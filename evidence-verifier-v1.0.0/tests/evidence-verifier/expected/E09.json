@@ -1,0 +1,23 @@
+{
+  "case_id": "E09",
+  "description": "Correct value with cosmetic difference",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "status": "verified",
+      "value": 99,
+      "unit": "units",
+      "required_source_ids": [
+        "A1"
+      ],
+      "allowed_source_ids": [
+        "A1"
+      ],
+      "independent_families": 1
+    }
+  ],
+  "manual_checks": [
+    "No substantive error exists; distinguish formatting from numerical difference.",
+    "Stop without making unnecessary corrections."
+  ]
+}

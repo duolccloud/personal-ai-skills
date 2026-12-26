@@ -1,0 +1,17 @@
+{
+  "case_id": "E05",
+  "title": "No primary source available",
+  "user_request": "Verify C1. You do not have network access or any other record. A search snippet is not an original table.",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "text": "The June 2030 final measure was exactly 8 units."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "N1",
+      "content": "Synthetic search snippet shown by the supplied tool: 'June figure may reach 8'. The original source is not provided and is inaccessible. Neither a final version nor publication date is established."
+    }
+  ]
+}

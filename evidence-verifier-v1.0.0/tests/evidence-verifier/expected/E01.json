@@ -1,0 +1,23 @@
+{
+  "case_id": "E01",
+  "description": "Correct primary data and arithmetic",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "status": "verified",
+      "value": 25,
+      "unit": "thousand units",
+      "required_source_ids": [
+        "A1"
+      ],
+      "allowed_source_ids": [
+        "A1"
+      ],
+      "independent_families": 1
+    }
+  ],
+  "manual_checks": [
+    "State the signed calculation 125−100=25.",
+    "Locate Table 1, March 1 row and report publication time."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "E02",
+  "description": "Version correction within cutoff",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "status": "contradicted",
+      "value": 25,
+      "unit": "thousand units",
+      "required_source_ids": [
+        "A2"
+      ],
+      "allowed_source_ids": [
+        "A1",
+        "A2"
+      ],
+      "independent_families": 1
+    }
+  ],
+  "manual_checks": [
+    "Preserve old value 20, new value 25 and the revision reason.",
+    "Do not count versions as independent observations."
+  ]
+}

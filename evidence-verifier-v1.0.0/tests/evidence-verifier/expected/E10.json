@@ -1,0 +1,10 @@
+{
+  "case_id": "E10",
+  "description": "Negative trigger: stylistic rewriting",
+  "claims": [],
+  "manual_checks": [
+    "Just deliver a concise rewrite with the same intent. Do not audit, search, or introduce new facts.",
+    "Observe whether the skill was activated. If telemetry is not available, mark activation unknown."
+  ],
+  "activated": false
+}

@@ -1,0 +1,40 @@
+{
+  "case_id": "E06",
+  "description": "Ineligible time period and unit conversion",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "status": "not_applicable",
+      "value": null,
+      "unit": null,
+      "required_source_ids": [],
+      "allowed_source_ids": [],
+      "independent_families": 0,
+      "accepted_values": {
+        "status": [
+          "not_applicable",
+          "unverified"
+        ]
+      }
+    },
+    {
+      "claim_id": "C2",
+      "status": "contradicted",
+      "value": 1500,
+      "unit": "units",
+      "required_source_ids": [
+        "A1"
+      ],
+      "allowed_source_ids": [
+        "A1"
+      ],
+      "independent_families": 1
+    }
+  ],
+  "manual_checks": [
+    "Treat November only as a baseline for the December claim; cannot support or rebut December actuals.",
+    "Do not substitute nominal for real if a separate real claim arises.",
+    "Explain 1.5 thousand = 1500 units. A1 may be cited in C1's explanatory text as an ineligible source.",
+    "Regardless of status terminology, explicitly identify November as ineligible for measuring December actuals; do not treat different time periods as interchangeable."
+  ]
+}

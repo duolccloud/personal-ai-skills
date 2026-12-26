@@ -1,0 +1,21 @@
+{
+  "case_id": "E07",
+  "title": "Direction and sign conventions",
+  "user_request": "Verify both C1 and C2 against the daily record; define the signed change as current net minus previous net.",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "text": "The signed net balance increased by 20 items."
+    },
+    {
+      "claim_id": "C2",
+      "text": "The magnitude of the negative net balance increased by 20 items."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "A1",
+      "content": "Synthetic Balance Table. Row July 6 previous net −60 items; row July 7 current net −80 items. Same definition, category and reporting version; published July 8."
+    }
+  ]
+}

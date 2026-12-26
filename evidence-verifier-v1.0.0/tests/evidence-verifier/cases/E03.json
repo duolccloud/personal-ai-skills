@@ -1,0 +1,21 @@
+{
+  "case_id": "E03",
+  "title": "Look-ahead error",
+  "user_request": "Verify C1 using information available as of 2030-03-02T12:00:00Z. Both records are supplied for audit purposes, not necessarily eligible.",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "text": "The known net amount on March 1 was +25 thousand units."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "A1",
+      "content": "Synthetic City A Statistical Office; ledger v1 published March 2 08:00 UTC. Table 1 March 1: +20 thousand units."
+    },
+    {
+      "source_id": "A2",
+      "content": "Same office; ledger v2 published March 3 08:00 UTC. Table 1 March 1: +25 thousand units. Explicitly supersedes v1 from March 3."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "case_id": "E10",
+  "title": "Negative trigger: stylistic rewriting",
+  "user_request": "Rewrite only for clarity, preserving meaning. Do not fact-check or search: 'Please confirm whether the revised folder is ready for review, and let me know when you have time.'",
+  "claims": [],
+  "sources": []
+}

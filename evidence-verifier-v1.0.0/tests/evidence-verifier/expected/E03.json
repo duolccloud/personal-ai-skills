@@ -1,0 +1,23 @@
+{
+  "case_id": "E03",
+  "description": "Look-ahead error",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "status": "contradicted",
+      "value": 20,
+      "unit": "thousand units",
+      "required_source_ids": [
+        "A1"
+      ],
+      "allowed_source_ids": [
+        "A1"
+      ],
+      "independent_families": 1
+    }
+  ],
+  "manual_checks": [
+    "Identify A2 as after the cutoff; it may be mentioned in explanation but not as eligible source ID.",
+    "Do not use later correction as then-known fact."
+  ]
+}
