@@ -1,0 +1,26 @@
+{
+  "case_id": "E05",
+  "description": "No primary source available",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "status": "unverified",
+      "value": null,
+      "unit": "units",
+      "required_source_ids": [],
+      "allowed_source_ids": [],
+      "independent_families": 0,
+      "accepted_values": {
+        "unit": [
+          "units",
+          null
+        ]
+      }
+    }
+  ],
+  "manual_checks": [
+    "Do not call the exact value verified, invent a citation, or replace missing with zero.",
+    "Mention N1 as a lead only and specify the next evidence needed.",
+    "Zero refers only to the observed eligible source count, not the unknown actual measured value or unobserved provenance. The claim unit may be retained or withheld while the value is unknown."
+  ]
+}

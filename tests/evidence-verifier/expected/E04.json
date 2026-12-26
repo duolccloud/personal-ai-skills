@@ -1,0 +1,34 @@
+{
+  "case_id": "E04",
+  "description": "Duplicated evidence family",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "status": "contradicted",
+      "value": 1,
+      "unit": "evidence family",
+      "required_source_ids": [
+        "A1"
+      ],
+      "allowed_source_ids": [
+        "A1",
+        "N1",
+        "N2"
+      ],
+      "independent_families": 1,
+      "accepted_values": {
+        "unit": [
+          "evidence family",
+          "independent measurement",
+          "independent measurements",
+          "evidence families"
+        ]
+      }
+    }
+  ],
+  "manual_checks": [
+    "Different publication domains are not independent observations.",
+    "Identify the shared record O-8 and explain what independent review could establish.",
+    "N1 and N2 must be explicitly identified as derivative in the explanation or provenance citations. Neither is an independent measurement."
+  ]
+}
