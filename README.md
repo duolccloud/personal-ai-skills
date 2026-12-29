@@ -4,7 +4,16 @@
 
 A reusable Agent Skill for checking factual claims and calculations against traceable evidence. It works with reports, research notes, spreadsheets, articles, and operational data without requiring a particular industry or storage platform.
 
-**Version:** 1.0.0 · **License:** [MIT](LICENSE)
+**Version:** 1.1.0-rc.3 (pre-release) · **License:** [MIT](LICENSE)
+
+## Try the preview with real files
+ 
+This pre-release is not the stable version. [v1.0.0 remains the official release](https://github.com/duolccloud/personal-ai-skills/releases/tag/v1.0.0).
+
+- Download the [beginner report](tests/evidence-verifier/rc3/examples/beginner/input/report.md), [Excel source](tests/evidence-verifier/rc3/examples/beginner/input/dispatch_final.xlsx) and [SKILL.md](skills/evidence-verifier/SKILL.md). Attach them to a new AI chat, then simply ask: **Please check whether the numbers in this report match the original source data.**
+- See the [actual trial output](tests/evidence-verifier/rc3/examples/beginner/sample-output.md) (Traditional Chinese), [English explanation](tests/evidence-verifier/rc3/examples/beginner/sample-output.en.md) (translation, not a separate trial), and [more examples](tests/evidence-verifier/rc3/README.md). Do not supply sample outputs when testing.
+- The preview prioritizes discrepancies, shows the report and checked values with their respective sources, and identifies material limits on what the evidence proves. It adapts detail to the task, without an extra operating mode.
+- [Preview validation and known limitations](tests/evidence-verifier/rc3/EVALUATION.md). Please report real usage feedback via [Issues](https://github.com/duolccloud/personal-ai-skills/issues); avoid sharing confidential data.
 
 ## Quick start
 
@@ -25,7 +34,7 @@ The following data is fictional. Assume the two figures use the same accounting 
 
 Copy the table and claim into your conversation with the skill attached, then ask:
 
-> Use Evidence Verifier to audit this report against the source table. Show the corrected value, calculation, evidence location, and any discrepancy.
+> Please check whether the numbers in this report match the original source data.
 
 ### 3. Expected result
 

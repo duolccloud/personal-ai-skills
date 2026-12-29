@@ -4,7 +4,16 @@
 
 這是一項可重複使用的 Agent Skill，協助核對事實主張、數據及計算是否具有可追溯的原始證據。適用於報告、研究筆記、試算表、文章及日常作業資料，不限特定產業或儲存平台。
 
-**版本：** 1.0.0 · **授權：** [MIT](LICENSE)
+**版本：** 1.1.0-rc.3（測試預覽版） · **授權：** [MIT](LICENSE)
+
+## 實際檔案試用
+
+本分支為預覽版，[正式版仍是 v1.0.0](https://github.com/duolccloud/personal-ai-skills/releases/tag/v1.0.0)。
+
+- 下載 [入門報告](tests/evidence-verifier/rc3/examples/beginner/input/report.md)、[Excel 原始資料](tests/evidence-verifier/rc3/examples/beginner/input/dispatch_final.xlsx) 及 [SKILL.md](skills/evidence-verifier/SKILL.md)，上傳至新的 AI 對話，只需說：**幫我檢查這份報告的數字是否與原始資料一致。**
+- [實際輸出](tests/evidence-verifier/rc3/examples/beginner/sample-output.md)、[更多範例](tests/evidence-verifier/rc3/README.zh-TW.md)。試用時勿上傳範例答案。
+- 優先顯示異常、原值與查核值各自來源、重要證據及不能證明的事項，依需求調整呈現深度，不增加操作模式。
+- [預覽版驗證與已知限制](tests/evidence-verifier/rc3/EVALUATION.zh-TW.md)。歡迎透過 [Issues](https://github.com/duolccloud/personal-ai-skills/issues) 回饋實際使用情形，不需分享機密資料。
 
 ## 一分鐘上手
 
@@ -25,7 +34,7 @@
 
 在已附上 Skill 的對話中，複製上方表格及主張，再輸入：
 
-> 請使用 Evidence Verifier 核對報告與原始表格，提供正確數字、計算過程、證據位置及差異。
+> 幫我檢查這份報告的數字是否與原始資料一致。
 
 ### 3. 預期結果
 

@@ -4,7 +4,16 @@
 
 事実に関する主張や数値、計算結果を、追跡可能な根拠資料に照らして確認するための再利用可能な Agent Skill です。報告書、調査メモ、表計算ファイル、記事、業務データなど、特定の業界やストレージ環境に依存せず利用できます。
 
-**バージョン:** 1.0.0 · **ライセンス:** [MIT](LICENSE)
+**バージョン:** 1.1.0-rc.3（プレビュー版） · **ライセンス:** [MIT](LICENSE)
+
+## 実際のファイルで試す
+
+このブランチはプレビュー版です。[正式版は引き続き v1.0.0](https://github.com/duolccloud/personal-ai-skills/releases/tag/v1.0.0) です。
+
+- [入門レポート](tests/evidence-verifier/rc3/examples/beginner/input/report.md)、[Excel 元資料](tests/evidence-verifier/rc3/examples/beginner/input/dispatch_final.xlsx)、[SKILL.md](skills/evidence-verifier/SKILL.md) をダウンロードし、新しい AI チャットに添付して、**このレポートの数値が元資料と一致しているか確認してください。** と依頼します。
+- [実際の試験出力](tests/evidence-verifier/rc3/examples/beginner/sample-output.md)（繁体字中国語）、[日本語の説明訳](tests/evidence-verifier/rc3/examples/beginner/sample-output.ja.md)（独立した試験ではありません）、[追加の例](tests/evidence-verifier/rc3/README.ja.md) を参照できます。試験時にはサンプル出力を添付しないでください。
+- 不一致、報告値と確認値それぞれの出典、根拠が何を証明できないかを優先し、必要に応じて詳細を調整します。特別な操作モードは不要です。
+- [プレビュー版の検証結果と既知の制約](tests/evidence-verifier/rc3/EVALUATION.ja.md)。実際の使用感は [Issues](https://github.com/duolccloud/personal-ai-skills/issues) にてお知らせください。機密資料は共有しないでください。
 
 ## クイックスタート（1分で試す）
 
@@ -25,7 +34,7 @@
 
 スキルを添付したチャットに、上記の表と主張をコピーし、次のように依頼してください。
 
-> Evidence Verifier を使用し、報告内容を根拠となる表と照合してください。正しい数値、計算式、根拠資料の該当箇所、および不一致を示してください。
+> このレポートの数値が元資料と一致しているか確認してください。
 
 ### 3. 期待される結果
 
